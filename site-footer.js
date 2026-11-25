@@ -164,9 +164,9 @@ function fixLabels(){
 }
 function fixTeam(){
  var ts=document.querySelector('.t-sub');
- if(ts)ts.textContent='We are a team of technologists, driven by deep technical curiosity. We believe that to invest in the future, you have to be willing to build it. Our team is becoming uniquely technical because the founders we back deserve partners who speak their language.';
+ if(ts){ts.innerHTML='We are a team of technologists, driven by deep technical curiosity. We believe that to invest in the future, you have to be willing to build it.<br>Our team is becoming uniquely technical because the founders we back deserve partners who speak their language.';ts.style.maxWidth='1300px';}
  var th2=document.querySelector('.t-headline');
- if(th2&&th2.getAttribute('data-h3')!=='1'){th2.setAttribute('data-h3','1');th2.innerHTML='The people behind<br><em>the next.</em>';}
+ if(th2&&th2.getAttribute('data-h3')!=='1'){th2.setAttribute('data-h3','1');th2.innerHTML='The people<br>behind <em>the next.</em>';}
  if(document.querySelector('.t-eyebrow'))window.SN_ALIGN_HERO('.t-eyebrow');
  if(document.querySelector('.t-tabs'))window.SN_HERO_GAP(['.t-sub'],'.t-tabs',40);
  var tb2=document.querySelectorAll('.sn-team .t-tab')[1];
@@ -247,7 +247,7 @@ function fixPf(){
  var pr=document.querySelector('.sn-pf-result');if(pr)pr.style.display='none';
  var d=document.querySelector('.sn-pf-display');
  if(d&&d.getAttribute('data-d3')!=='1'){d.setAttribute('data-d3','1');d.innerHTML='Companies<br>we believe in<br><em>will define us.</em>';}
- var ps=document.querySelector('.sn-pf-sub');if(ps)ps.textContent='We invest in exceptional founders and startups building in strategic areas. Samsung partnership opportunities await the rare ventures demonstrating breakthrough potential.';
+ var ps=document.querySelector('.sn-pf-sub');if(ps){ps.innerHTML='We invest in exceptional founders and startups building in strategic areas.<br>Samsung partnership opportunities await the rare ventures demonstrating breakthrough potential.';ps.style.maxWidth='1100px';}
  var fe=document.querySelector('.sn-pf-final-eyebrow');
  if(fe&&!fe.querySelector('.dot'))fe.innerHTML='<span class="dot"></span>FROM FIRST CHECK TO GLOBAL SCALE';
  var fdisp=document.querySelector('.sn-pf-final-display');

@@ -1,13 +1,13 @@
 
 /* FONT RESCUE v21 — Webflow 커스텀 폰트 파일 403 (11/16 재업로드분 깨짐) → 에셋 호스팅 TTF로 @font-face 오버라이드. 사이트 설정 폰트가 복구되면 이 블록은 제거 가능(동일 렌더) */
-@font-face{font-family:'Samsungsharpsans';font-weight:700;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6afb9976ed9b81e2ec9aa5bc_sn-SharpSans-Bold.ttf') format('truetype');}
-@font-face{font-family:'Samsungsharpsans';font-weight:500;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6afb99764f25c9b3a85b3929_sn-SharpSans-Medium.ttf') format('truetype');}
-@font-face{font-family:'Samsungsharpsans';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6afb99769ffbb0cc973094d5_sn-SharpSans-Regular.ttf') format('truetype');}
-@font-face{font-family:'Samsungone 300 V 1';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6afb997695310687db6b08bc_sn-One-300.ttf') format('truetype');}
-@font-face{font-family:'Samsungone 400 V 1';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6afb9977ef0025caee0de53b_sn-One-400.ttf') format('truetype');}
-@font-face{font-family:'Samsungone 500 V 1';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6afb99778572f41a284a0e8a_sn-One-500.ttf') format('truetype');}
-@font-face{font-family:'Samsungone 600 V 1';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6afb99788572f41a284a0ed9_sn-One-600.ttf') format('truetype');}
-@font-face{font-family:'SamsungOne';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6afb9977ef0025caee0de53b_sn-One-400.ttf') format('truetype');}
+@font-face{font-family:'Samsungsharpsans';font-weight:700;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6b0296480353412a8b0b823e_sn-SharpSans-Bold.woff2') format('woff2');}
+@font-face{font-family:'Samsungsharpsans';font-weight:500;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6b0296483541824a368185cf_sn-SharpSans-Medium.woff2') format('woff2');}
+@font-face{font-family:'Samsungsharpsans';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6b02964876a69483962b4f2b_sn-SharpSans-Regular.woff2') format('woff2');}
+@font-face{font-family:'Samsungone 300 V 1';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6b02964776a69483962b4ee3_sn-One-300.woff2') format('woff2');}
+@font-face{font-family:'Samsungone 400 V 1';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6b029647e932c0944e0a34e5_sn-One-400.woff2') format('woff2');}
+@font-face{font-family:'Samsungone 500 V 1';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6b029647e932c0944e0a34f3_sn-One-500.woff2') format('woff2');}
+@font-face{font-family:'Samsungone 600 V 1';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6b02964715bd5bab843e4b80_sn-One-600.woff2') format('woff2');}
+@font-face{font-family:'SamsungOne';font-weight:400;font-style:normal;font-display:swap;src:url('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6b029647e932c0944e0a34e5_sn-One-400.woff2') format('woff2');}
 
 
 
