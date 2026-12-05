@@ -84,7 +84,7 @@ function fixHome(){
   q2.parentNode.insertBefore(act,q2.nextSibling);
  }
  if(document.querySelector('.hero')&&!document.querySelector('.sn-marq')){
-  fetch('https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6ae52a605dfe7cb125ae4c50_pf-companies-v3.json').then(function(r){return r.json();}).then(function(data){
+  fetch('https://cdn.jsdelivr.net/gh/adelaseo-afk/snext-site-assets@d6e181ddb302b56b9597e299d0c5df267df6b1f3/data/pf-companies-v3.json').then(function(r){return r.json();}).then(function(data){
    if(document.querySelector('.sn-marq'))return;
    window.SN_PF_DATA=data;
    var SECS=['AI','Robotics','Health Tech','Services','Frontier'];
@@ -287,7 +287,7 @@ try{new MutationObserver(function(){if(moScheduled)return;moScheduled=true;setTi
 
 (function(){
 if(location.pathname.replace(/\/$/,'')!=='/portfolio')return;
-var U2='https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6ae52a605dfe7cb125ae4c50_pf-companies-v3.json';
+var U2='https://cdn.jsdelivr.net/gh/adelaseo-afk/snext-site-assets@d6e181ddb302b56b9597e299d0c5df267df6b1f3/data/pf-companies-v3.json';
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function clean(n){var x=String(n).replace(/\s*\([^)]*\)/g,'').trim();return x||n;}
 function applySector(){var want=new URLSearchParams(location.search).get('sector');if(!want)return;var tb=document.querySelector('#snpf .snpf-tab[data-s="'+want+'"]');if(tb)tb.click();}
@@ -355,8 +355,9 @@ if(!slug){
  },200);
  return;
 }
-var U='https://cdn.prod.website-files.com/69ab197ca148d582724c4ac3/6a6eb2e05b71437b805448fb_blog-posts.json';
-fetch(U).then(function(r){return r.json();}).then(function(data){
+/* Blog posts now live in the Webflow CMS at /blog-posts/<slug>; the /blog page redirects legacy ?post= links. Nothing to do here. */
+return;
+var U='';if(U)fetch(U).then(function(r){return r.json();}).then(function(data){
  var i=-1;for(var k=0;k<data.length;k++){if(data[k].s===slug){i=k;break;}}
  if(i<0)return;
  var prev=i>0?data[i-1]:null, next=i<data.length-1?data[i+1]:null;
